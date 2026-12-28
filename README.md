@@ -230,7 +230,7 @@ const josephNyagwencha = {
 <div align="center">
 
 <a href="https://github.com/JonSolutions">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JonSolutions&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JonSolutions&theme=tokyonight" alt="GitHub Stats" />
 </a>
 &nbsp;
 <a href="https://github.com/JonSolutions">
