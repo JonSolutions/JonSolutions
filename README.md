@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" alt="Joseph Nyagwencha — JonSolutions" width="100%" />
 
 <a href="https://onguso.co.ke">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Full-Stack+%26+Systems+Engineer+%7C+TypeScript+%C2%B7+Python+%C2%B7+Elixir+%C2%B7+Java+%C2%B7+Rust;Founder+%26+Principal+Engineer+%40+JonSolutions+(onguso.co.ke);Multi-Tenant+SaaS+%C2%B7+Distributed+APIs+%C2%B7+Kubernetes+(k3s)+%C2%B7+Linux+Infra;Production-First+Engineering+%7C+CI%2FCD+%C2%B7+Zero-Trust+Security+%C2%B7+Clean+Architecture" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=880&lines=Full-Stack+%26+Systems+Engineer+%7C+TS+%C2%B7+Python+%C2%B7+Elixir+%C2%B7+Java+%C2%B7+Rust;Founder+%26+Principal+Engineer+%40+JonSolutions+(onguso.co.ke);Multi-Tenant+SaaS+%C2%B7+Distributed+APIs+%C2%B7+Kubernetes+(k3s);Production-First+Code+%7C+CI%2FCD+%C2%B7+Zero-Trust+Security" alt="Typing SVG" />
 </a>
 
 <br/><br/>
