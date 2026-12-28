@@ -230,11 +230,11 @@ const josephNyagwencha = {
 <div align="center">
 
 <a href="https://github.com/JonSolutions">
-  <img src="https://github-readme-stats.vercel.app/api?username=JonSolutions&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JonSolutions&theme=tokyonight" alt="GitHub Stats" />
 </a>
 &nbsp;
 <a href="https://github.com/JonSolutions">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JonSolutions&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JonSolutions&theme=tokyonight" alt="Top Languages" />
 </a>
 
 <br/>
