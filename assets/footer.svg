@@ -1,0 +1,11 @@
+<svg width="100%" viewBox="0 0 960 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#111b33"/>
+      <stop offset="100%" stop-color="#0a192f"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,28 Q240,0 480,22 T960,14 L960,100 L0,100 Z" fill="url(#fg)"/>
+  <text x="480" y="68" text-anchor="middle" font-family="'JetBrains Mono', 'Segoe UI', monospace" font-size="15" font-weight="600" fill="#38bdf8">Engineered for Reliability · Built to Scale · onguso.co.ke</text>
+</svg>
