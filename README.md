@@ -128,7 +128,7 @@ const josephNyagwencha = {
 ### 1. JonSolutions Platform — Live Engineering Portfolio & CMS
 > Service-agnostic studio platform deployed in production at **[onguso.co.ke](https://onguso.co.ke)** with dynamic CMS routing, operational outbox schema, fail-closed admin gates, and automated Trivy security checks.
 
-**Stack:** `Next.js 16` `TypeScript` `Payload CMS v3` `Neon PostgreSQL 18` `Vercel` `Cloudflare`
+**Stack:** `Next.js 16` `TypeScript` `Payload CMS v3` `Neon PostgreSQL 18` `Vercel` `Cloudflare` · **[Architecture Case Study →](https://github.com/JonSolutions/jonsolutions-platform-architecture)**
 
 | Capability | Engineering Implementation |
 | :--- | :--- |
@@ -189,7 +189,7 @@ const josephNyagwencha = {
 
 ### 6. LedgerForge (Rust) & Edge Wi-Fi Infrastructure
 - **[LedgerForge](https://github.com/JonSolutions/ledgerforge-main)** — Multi-crate Rust ledger engine with `Dockerfile`, `ARCHITECTURE.md`, `SECURITY.md`, `deny.toml` supply-chain checks, and test suites.
-- **Custom Wi-Fi Captive Portal & Hotspot Platform *(Private Production System)*** — Elixir/Phoenix payment API + Next.js portal deployed via GitHub Actions to a self-hosted Debian `k3s` cluster with `opennds`, RFC 8910 DHCP Option 114 (`dnsmasq`), and Tailscale mesh networking.
+- [**Wi-Fi Captive Portal **Custom Wi-Fi Captive Portal & Hotspot Platform *(Private Production System)*** k3s Edge Platform**](https://github.com/JonSolutions/wifi-captive-portal-architecture) *(Architecture Case Study)* — Elixir/Phoenix payment API + Next.js portal deployed via GitHub Actions to a self-hosted Debian `k3s` cluster with `opennds`, RFC 8910 DHCP Option 114 (`dnsmasq`), and Tailscale mesh networking.
 - **[KeepHotspotAlive](https://github.com/JonSolutions/KeepHotspotAlive)** [![Lint](https://github.com/JonSolutions/KeepHotspotAlive/actions/workflows/lint.yml/badge.svg)](https://github.com/JonSolutions/KeepHotspotAlive/actions/workflows/lint.yml) — Automated Windows PowerShell networking watchdog.
 
 ---
