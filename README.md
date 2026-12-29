@@ -3,14 +3,14 @@
 <img src="./assets/banner.svg" alt="Joseph Nyagwencha — JonSolutions" width="100%" />
 
 <a href="https://onguso.co.ke">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=880&lines=Full-Stack+%26+Systems+Engineer+%7C+TS+%C2%B7+Python+%C2%B7+Elixir+%C2%B7+Java+%C2%B7+Rust;Founder+%26+Principal+Engineer+%40+JonSolutions+(onguso.co.ke);Multi-Tenant+SaaS+%C2%B7+Distributed+APIs+%C2%B7+Kubernetes+(k3s);Production-First+Code+%7C+CI%2FCD+%C2%B7+Zero-Trust+Security" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=880&lines=Full-Stack+%26+Systems+Engineer+%7C+TypeScript+%C2%B7+Python+%C2%B7+Elixir+%C2%B7+Java+%C2%B7+Rust;Founder+%26+Principal+Engineer+%40+JonSolutions+(onguso.co.ke);Multi-Tenant+SaaS+%C2%B7+Distributed+APIs+%C2%B7+Kubernetes+(k3s)+%C2%B7+Linux+Infra;Production-First+Engineering+%7C+CI%2FCD+%C2%B7+Zero-Trust+Security+%C2%B7+Clean+Architecture" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
 <a href="https://onguso.co.ke"><img src="https://img.shields.io/badge/Portfolio-onguso.co.ke-0284c7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:joseph@onguso.co.ke"><img src="https://img.shields.io/badge/Email-joseph%40onguso.co.ke-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/JonSolutions"><img src="https://img.shields.io/badge/GitHub-JonSolutions-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/nyagwencha/"><img src="https://img.shields.io/badge/LinkedIn-nyagwencha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:nyagwenchajoseph84@gmail.com"><img src="https://img.shields.io/badge/Email-nyagwenchajoseph84%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/>
 
@@ -25,18 +25,22 @@
 
 ## About Me
 
+I build production web platforms, high-integrity backend APIs, and self-hosted Linux/Kubernetes systems that hold up outside localhost—tested, security-scanned, and running in production.  
+Open to **Full-Stack, Backend, and Systems Software Engineer** roles (remote worldwide & hybrid Nairobi).
+
 ```typescript
 const josephNyagwencha = {
-  name:       "Joseph Nyagwencha (Joseph Onguso)",
+  name:       "Joseph Nyagwencha",
   brand:      "JonSolutions",
-  role:       "Full-Stack & Systems Engineer",
+  role:       "Full-Stack & Systems Software Engineer",
   location:   "Kenya (EAT / UTC+3) · Remote Worldwide",
   website:    "https://onguso.co.ke",
+  linkedin:   "https://www.linkedin.com/in/nyagwencha/",
 
   engineeringFocus: [
     "Multi-tenant SaaS & modern Next.js / TypeScript web platforms",
     "High-reliability backend APIs (Python/Django, Java/Spring Boot, Elixir/Phoenix)",
-    "Systems programming & deterministic engines (Rust, Zig)",
+    "Systems programming & deterministic engines (Rust)",
     "Self-hosted Linux, Docker & Kubernetes (k3s) production infrastructure",
   ],
 
@@ -46,39 +50,31 @@ const josephNyagwencha = {
     operations:  "Reproducible Docker/k3s deployments, health probes, and observability",
   },
 
-  openTo:     ["Backend Engineering", "Full-Stack Engineering", "Platform / Systems Engineering", "Technical Consulting"],
+  openTo:     ["Full-Stack Engineering", "Backend Engineering", "Systems / Platform Engineering", "Contract Architecture"],
   contact: {
-    email:        "joseph@onguso.co.ke",
+    email:        "nyagwenchajoseph84@gmail.com",
     responseTime: "Within 24 hours",
     remote:       true,
   },
 };
 ```
 
-| | |
-| :--- | :--- |
-| **Role** | Independent Software Engineer & Founder @ [JonSolutions](https://onguso.co.ke) |
-| **Location** | Kenya (UTC+3 / EAT) · Available for Remote & Hybrid Roles Worldwide |
-| **Core Focus** | Full-Stack Web Platforms, Distributed APIs, Kubernetes (`k3s`) & Linux Systems |
-| **Production Stack** | TypeScript, Next.js, Python/Django, Elixir/Phoenix, Java/Spring Boot, Rust, PostgreSQL |
-| **Engineering Standard** | Automated CI/CD, Containerized Builds, Strict Security Hygiene, Clean Docs |
-| **Open To** | Full-Time Engineering Roles · Contract Architecture · Production MVP Delivery |
-
 ---
 
-## JonSolutions — Production Engineering Studio
+## Featured Systems & Verified Proof
 
-<div align="center">
+Production platforms (with public architecture case studies to protect proprietary code) alongside open-source repositories verified by automated GitHub Actions CI.
 
-> *"Building resilient web platforms, high-integrity backend services, and self-hosted infrastructure designed to run in production—not just on localhost."*
-
-</div>
-
-**[JonSolutions (onguso.co.ke)](https://onguso.co.ke)** is my independent engineering practice focused on end-to-end delivery: from database schema design and secure API boundaries to edge-deployed frontends and automated Kubernetes operations.
-
-| Reliability | Security by Default | Polyglot Depth | Operational Discipline |
-| :--- | :--- | :--- | :--- |
-| Health-checked services (`/api/readyz`), transactional boundaries, and fault-tolerant design | Fail-closed authentication, secret hygiene, and automated security scanning (Trivy) | Right runtime for the job: TypeScript/Next.js, Python, Elixir/BEAM, Java, and Rust | GitHub Actions CI/CD, Docker, `k3s` clusters, Cloudflare DNS, and Tailscale networking |
+| Project | What It Does | Verified Proof |
+| :--- | :--- | :--- |
+| **[JonSolutions Platform](https://github.com/JonSolutions/jonsolutions-platform-architecture)** · [Live](https://onguso.co.ke) | Production Next.js 16 + Payload CMS v3 + Neon PostgreSQL 18 studio platform with dynamic routing and isolated `public` / `ops` schemas | `56/56` unit tests passing · Trivy `0` Critical/High · fail-closed `/admin` & `/api/leads` gate · `/api/readyz` probe |
+| **[Wi-Fi Captive Portal](https://github.com/JonSolutions/wifi-captive-portal-architecture)** | Self-hosted hotspot billing and captive portal running Elixir/Phoenix + Next.js on a Debian Linux `k3s` cluster | Live `k3s` deployment · `opennds` + `dnsmasq` RFC 8910 Option 114 · custom `ndsctl` shim · Tailscale mesh |
+| **[multi-tenant-saas](https://github.com/JonSolutions/multi-tenant-saas)** · [Demo](https://multi-tenant-saas-chi.vercel.app) | Multi-tenant real estate SaaS for landlords, agents, and tenants (leases, rent records, maintenance workflows) | [![CI](https://github.com/JonSolutions/multi-tenant-saas/actions/workflows/ci.yml/badge.svg)](https://github.com/JonSolutions/multi-tenant-saas/actions/workflows/ci.yml) · Live Vercel demo |
+| **[django_bank_transaction_api](https://github.com/JonSolutions/django_bank_transaction_api)** | Python/Django REST financial API for account transfers, balance management, and immutable transaction audit trails | [![CI](https://github.com/JonSolutions/django_bank_transaction_api/actions/workflows/ci.yml/badge.svg)](https://github.com/JonSolutions/django_bank_transaction_api/actions/workflows/ci.yml) · Nixpacks-ready |
+| **[spring_jwt_auth_api](https://github.com/JonSolutions/spring_jwt_auth_api)** | Java 17 / Spring Boot microservice for stateless JWT issuance, validation, and role-based access control | [![CI](https://github.com/JonSolutions/spring_jwt_auth_api/actions/workflows/ci.yml/badge.svg)](https://github.com/JonSolutions/spring_jwt_auth_api/actions/workflows/ci.yml) · Maven build verified |
+| **[elixir_phoenix_chat_app](https://github.com/JonSolutions/elixir_phoenix_chat_app)** | Real-time fault-tolerant messaging backend built on Elixir, Phoenix Channels, and the BEAM VM | [![CI](https://github.com/JonSolutions/elixir_phoenix_chat_app/actions/workflows/ci.yml/badge.svg)](https://github.com/JonSolutions/elixir_phoenix_chat_app/actions/workflows/ci.yml) · OTP/WebSockets |
+| **[KeepHotspotAlive](https://github.com/JonSolutions/KeepHotspotAlive)** | Automated Windows PowerShell networking watchdog to maintain persistent hotspot connectivity | [![Lint](https://github.com/JonSolutions/KeepHotspotAlive/actions/workflows/lint.yml/badge.svg)](https://github.com/JonSolutions/KeepHotspotAlive/actions/workflows/lint.yml) · PSScriptAnalyzer |
+| **[ledgerforge-main](https://github.com/JonSolutions/ledgerforge-main)** | Multi-crate Rust ledger engine with `ARCHITECTURE.md`, `SECURITY.md`, `Dockerfile`, and `deny.toml` supply-chain checks | Workspace crates · Dockerized · Cargo-deny policy |
 
 ---
 
@@ -123,77 +119,6 @@ const josephNyagwencha = {
 
 ---
 
-## Featured Production Systems
-
-### 1. JonSolutions Platform — Live Engineering Portfolio & CMS
-> Service-agnostic studio platform deployed in production at **[onguso.co.ke](https://onguso.co.ke)** with dynamic CMS routing, operational outbox schema, fail-closed admin gates, and automated Trivy security checks.
-
-**Stack:** `Next.js 16` `TypeScript` `Payload CMS v3` `Neon PostgreSQL 18` `Vercel` `Cloudflare` · **[Architecture Case Study →](https://github.com/JonSolutions/jonsolutions-platform-architecture)**
-
-| Capability | Engineering Implementation |
-| :--- | :--- |
-| **Dynamic CMS Architecture** | Service-agnostic `/services/[slug]` & `/[slug]` routes, dynamic `sitemap.xml`, and per-route OG images |
-| **Operational Data Isolation** | Dedicated `ops` PostgreSQL schema (`outbox_events`, `deliveries`, `audit_log`) separated from CMS tables |
-| **Security & Readiness** | Fail-closed proxy gate on `/admin` & `/api/leads`, `/api/readyz` DB probe, and 0 CRITICAL/HIGH Trivy gate |
-
----
-
-### 2. Multi-Tenant Real Estate SaaS
-[![CI](https://github.com/JonSolutions/multi-tenant-saas/actions/workflows/ci.yml/badge.svg)](https://github.com/JonSolutions/multi-tenant-saas/actions/workflows/ci.yml)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat-square&logo=vercel)](https://multi-tenant-saas-chi.vercel.app)
-
-> Multi-tenant property management platform designed for landlords, agents, and tenants—covering leases, payments, maintenance workflows, and analytics dashboards.
-
-**Stack:** `TypeScript` `React` `Vite` `Spring Boot` `Django` · **[View Repository →](https://github.com/JonSolutions/multi-tenant-saas)**
-
-| Module | Details |
-| :--- | :--- |
-| **Tenant Isolation** | Role-aware workflows for landlords, property managers, and tenants |
-| **Operations & Billing** | Lease lifecycle tracking, rent payment records, and maintenance request pipelines |
-| **CI/CD** | Automated Node.js TypeScript production build verification via GitHub Actions |
-
----
-
-### 3. Banking Transaction REST API
-[![CI](https://github.com/JonSolutions/django_bank_transaction_api/actions/workflows/ci.yml/badge.svg)](https://github.com/JonSolutions/django_bank_transaction_api/actions/workflows/ci.yml)
-
-> Secure financial REST API implementing account transfers, payment processing, balance management, and immutable transaction audit trails.
-
-**Stack:** `Python` `Django REST Framework` `PostgreSQL` `Nixpacks` · **[View Repository →](https://github.com/JonSolutions/django_bank_transaction_api)**
-
-| Module | Details |
-| :--- | :--- |
-| **Ledger Integrity** | Structured transfer and balance update flows with full transaction history |
-| **Auditability** | End-to-end audit trails designed for financial traceability |
-| **Deployment & CI** | Nixpacks-ready packaging with automated Django system-check CI |
-
----
-
-### 4. Stateless JWT Authentication Microservice
-[![CI](https://github.com/JonSolutions/spring_jwt_auth_api/actions/workflows/ci.yml/badge.svg)](https://github.com/JonSolutions/spring_jwt_auth_api/actions/workflows/ci.yml)
-
-> Java Spring Boot authentication service providing stateless JWT issuance, validation, and role-based access control for distributed backends.
-
-**Stack:** `Java 17` `Spring Boot` `Spring Security` `JWT` `Maven` · **[View Repository →](https://github.com/JonSolutions/spring_jwt_auth_api)**
-
----
-
-### 5. Real-Time Chat Engine (Elixir / Phoenix)
-[![CI](https://github.com/JonSolutions/elixir_phoenix_chat_app/actions/workflows/ci.yml/badge.svg)](https://github.com/JonSolutions/elixir_phoenix_chat_app/actions/workflows/ci.yml)
-
-> Fault-tolerant, low-latency real-time messaging backend powered by Elixir, Phoenix Channels, and the BEAM VM.
-
-**Stack:** `Elixir` `Phoenix` `WebSockets` `OTP` · **[View Repository →](https://github.com/JonSolutions/elixir_phoenix_chat_app)**
-
----
-
-### 6. LedgerForge (Rust) & Edge Wi-Fi Infrastructure
-- **[LedgerForge](https://github.com/JonSolutions/ledgerforge-main)** — Multi-crate Rust ledger engine with `Dockerfile`, `ARCHITECTURE.md`, `SECURITY.md`, `deny.toml` supply-chain checks, and test suites.
-- [**Wi-Fi Captive Portal **Custom Wi-Fi Captive Portal & Hotspot Platform *(Private Production System)*** k3s Edge Platform**](https://github.com/JonSolutions/wifi-captive-portal-architecture) *(Architecture Case Study)* — Elixir/Phoenix payment API + Next.js portal deployed via GitHub Actions to a self-hosted Debian `k3s` cluster with `opennds`, RFC 8910 DHCP Option 114 (`dnsmasq`), and Tailscale mesh networking.
-- **[KeepHotspotAlive](https://github.com/JonSolutions/KeepHotspotAlive)** [![Lint](https://github.com/JonSolutions/KeepHotspotAlive/actions/workflows/lint.yml/badge.svg)](https://github.com/JonSolutions/KeepHotspotAlive/actions/workflows/lint.yml) — Automated Windows PowerShell networking watchdog.
-
----
-
 ## Engineering Capabilities
 
 | Domain | Stack & Tooling | What I Deliver |
@@ -205,51 +130,25 @@ const josephNyagwencha = {
 
 ---
 
-## Engineering Process
-
-```
-┌────────────────┐    ┌────────────────┐    ┌────────────────┐    ┌────────────────┐
-│  1. DISCOVER   │───▶│  2. ARCHITECT  │───▶│ 3. BUILD & CI  │───▶│ 4. SHIP & OPS  │
-│                │    │                │    │                │    │                │
-│ Clear Scope    │    │ Data Modeling  │    │ Typed Code     │    │ Containers/k3s │
-│ Failure Modes  │    │ API Contracts  │    │ Automated Tests│    │ Health Probes  │
-│ Security Model │    │ Threat Surface │    │ CI/CD Gates    │    │ Observability  │
-└────────────────┘    └────────────────┘    └────────────────┘    └────────────────┘
-```
-
-### Engineering Philosophy
-- **Evidence Over Claims** — Ship working code, green CI pipelines, and verifiable architecture.
-- **Security by Default** — Fail-closed gates, zero committed secrets, and strict dependency hygiene.
-- **Boring, Reliable Foundations** — Clean schemas, explicit error handling, and reproducible builds.
-- **Right Tool for the Problem** — TypeScript for web velocity, Python/Java for APIs, Elixir for concurrency, Rust for safety-critical systems.
-
----
-
 ## GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/JonSolutions">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JonSolutions&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JonSolutions&theme=tokyonight" alt="GitHub Profile Details" />
+</a>
+
+<br/>
+
+<a href="https://github.com/JonSolutions">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JonSolutions&theme=tokyonight" alt="Repos Per Language" />
 </a>
 &nbsp;
 <a href="https://github.com/JonSolutions">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JonSolutions&theme=tokyonight" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=JonSolutions&theme=tokyonight&hide_border=true&background=1a1b27&stroke=38bdf8&ring=38bdf8&fire=22d3ee&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=94a3b8" alt="GitHub Streak" height="180" />
 </a>
 
-<br/>
-
-<a href="https://github.com/JonSolutions">
-  <img src="https://streak-stats.demolab.com/?user=JonSolutions&theme=tokyonight&hide_border=true&background=0d1117&stroke=38bdf8&ring=38bdf8&fire=22d3ee&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=94a3b8" alt="GitHub Streak" />
-</a>
-
-<br/>
-
-<a href="https://github.com/JonSolutions">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JonSolutions&custom_title=JonSolutions%20Contribution%20Graph&bg_color=0d1117&color=38bdf8&line=0284c7&point=22d3ee&area=true&area_color=0284c7&hide_border=true" alt="Contribution Activity Graph" />
-</a>
-
-<br/>
+<br/><br/>
 
 <details>
   <summary>Watch my contribution graph get eaten by the snake</summary>
@@ -269,14 +168,15 @@ const josephNyagwencha = {
 
 <div align="center">
 
-| Portfolio | Email | Location | Availability |
+| Portfolio | LinkedIn | Email | Availability |
 | :--- | :--- | :--- | :--- |
-| [onguso.co.ke](https://onguso.co.ke) | [joseph@onguso.co.ke](mailto:joseph@onguso.co.ke) | Kenya (UTC+3 / EAT) | Remote Worldwide · Replies within 24h |
+| [onguso.co.ke](https://onguso.co.ke) | [linkedin.com/in/nyagwencha](https://www.linkedin.com/in/nyagwencha/) | [nyagwenchajoseph84@gmail.com](mailto:nyagwenchajoseph84@gmail.com) | Remote Worldwide · Replies within 24h |
 
 <br/>
 
 <a href="https://onguso.co.ke"><img src="https://img.shields.io/badge/Visit%20Portfolio-onguso.co.ke-0284c7?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Portfolio" /></a>
-<a href="mailto:joseph@onguso.co.ke"><img src="https://img.shields.io/badge/Email%20Me-joseph%40onguso.co.ke-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" /></a>
+<a href="https://www.linkedin.com/in/nyagwencha/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:nyagwenchajoseph84@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-nyagwenchajoseph84%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" /></a>
 
 <br/><br/>
 
